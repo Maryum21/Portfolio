@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maryum Rashid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <span class="nav-prompt">>_ root@portfolio_</span>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+    <div class="nav-links" id="navLinks">
+        <a href="#about">./about.me</a>
+        <a href="#skills">./skills.txt</a>
+        <a href="#projects">./projects/</a>
+        <a href="#education">./education.txt</a>
+        <a href="#contact">./contact.sh</a>
+    </div>
+</nav>
+
+<main>
+    <section id="about">
+        <h1>maryum@portfolio:~# <span class="cursor"></span></h1>
+        <p>> Aspiring Security Engineer · Applied Post-Quantum Cryptography</p>
+        <p>> I'm Maryum, a final year Computer Science student at the University of Staffordshire, specialising in cybersecurity.</p>
+        <p>> I'm working towards becoming a security engineer, with a focus on how cryptography breaks in real code. My dissertation looks at implementation weaknesses in ML-KEM, a post-quantum encryption standard. I also like seeing things from the attacker's side, so I practise in my home lab and simulated environments.</p>
+        <p>> One of my biggest priorities is promoting cyber awareness among young people. As technology grows, kids adapt to it, and I want to help make the internet a safer place for them.</p>
+        <p>> I also enjoy reading, writing, gaming and exploring new technologies.</p>
+    </section>
+
+    <section id="skills">
+        <h2>$ cat skills.txt</h2>
+
+        <div class="skill-group">
+            <p class="skill-label">> Languages</p>
+            <p>Python · Java · SQL · JavaScript · HTML/CSS · C</p>
+        </div>
+
+        <div class="skill-group">
+            <p class="skill-label">> Cybersecurity concepts</p>
+            <p>Penetration Testing · Intrusion Detection · Cryptography · Post-Quantum Cryptography · Side-Channel Analysis · Incident Response · Risk Management</p>
+        </div>
+
+        <div class="skill-group">
+            <p class="skill-label">> Security tools</p>
+            <p>Kali Linux · Metasploit · Nmap · Wireshark</p>
+        </div>
+
+        <div class="skill-group">
+            <p class="skill-label">> Tools &amp; Platforms</p>
+            <p>VMware · Git &amp; GitHub · VS Code · AWS · Linux · Debian · Windows · Firebase · Hack The Box · TryHackMe</p>
+        </div>
+
+        <div class="skill-group">
+            <p class="skill-label">> Upcoming Projects</p>
+            <p>Timing Attack Demo · Quantum Readiness Scanner · Containerised Home Lab (Docker &amp; Terraform)</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>$ ls projects/</h2>
+
+        <div class="project-card">
+            <p class="project-title">> ml_kem_implementation_security/ [in progress]</p>
+            <p>Final year dissertation investigating implementation weaknesses in ML-KEM, the NIST post-quantum encryption standard. Examines how flaws in the Fujisaki-Okamoto check and side-channel leaks could let an attacker recover the key while the scheme still appears to work.</p>
+            <p class="project-tag">[ post-quantum · ML-KEM · side-channels · python ]</p>
+        </div>
+
+        <div class="project-card">
+            <p class="project-title">> home_cybersecurity_lab/</p>
+            <p>Built a VMware lab with Kali Linux, Metasploitable and a Windows VM. Used Nmap for host discovery and service scanning to map open ports, and Metasploit to spoof the Metasploitable machine's IP address and attack the Windows target, which visibly slowed it down. Captured the traffic in Wireshark and analysed how the attack worked.</p>
+            <p class="project-tag">[ kali linux · nmap · metasploit · wireshark · vmware ]</p>
+        </div>
+
+        <div class="project-card">
+            <p class="project-title">> network_config_lab/</p>
+            <p>Configured Cisco routers and switches through the command line, both in Cisco Packet Tracer and on physical equipment in the university network rack using console connections. Assigned IP addresses, set device passwords and used Wireshark to capture and analyse traffic.</p>
+            <p class="project-tag">[ cisco · packet tracer · cli · wireshark · networking ]</p>
+        </div>
+
+        <div class="project-card">
+            <p class="project-title">> sakura_night/ [published]</p>
+            <p>Designed and published a VS Code colour theme to the Visual Studio Marketplace. Built around a dark background with soft pink and purple accents. Managed the full workflow from scaffolding to marketplace deployment.</p>
+            <p class="project-tag">[ vs code · json · ui design · published ]</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>$ cat education.txt</h2>
+
+        <div class="skill-group">
+            <p class="skill-label">> BSc Computer Science (Hons)</p>
+            <p>University of Staffordshire · 2024 - Present</p>
+            <p>Specialisation: Cybersecurity</p>
+            <p>Core Modules: Hardware, Microcontrollers &amp; Sensors · Network Fundamentals · Cloud &amp; Cyber · Ethical Hacking · Cybersecurity · Network &amp; Infrastructure Security</p>
+        </div>
+
+        <div class="skill-group">
+            <p class="skill-label">> Work</p>
+            <p>Staffordshire Students' Union (Voice) · Student Panel Member for Academic Quality · Student Ambassador (Rising Star Award) · Student Content Creator</p>
+        </div>
+
+        <div class="skill-group">
+            <p class="skill-label">> Leadership &amp; Volunteering</p>
+            <p>Student Trustee, Students' Union Board of Trustees · Stemettes Volunteer · Computing Society Communications Officer · Computing Subject Representative</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>$ ping maryum</h2>
+
+        <div class="skill-group">
+            <p class="skill-label">> email: <a href="mailto:maryumrashid1@gmail.com">maryumrashid1@gmail.com</a></p>
+            <p class="skill-label">> linkedin: <a href="https://www.linkedin.com/in/maryum-rashid-2a15b5336/" target="_blank">linkedin.com/in/Maryum-Rashid</a></p>
+            <p class="skill-label">> github: <a href="https://github.com/Maryum21" target="_blank">github.com/Maryum21</a></p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>root@maryum:~# ▋ &copy; 2026 Maryum Rashid. All rights reserved.</p>
+</footer>
+
+<script>
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    function toggleMenu() {
+        document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.forEach(link => link.classList.remove('active'));
+                const id = entry.target.getAttribute('id');
+                const activeLink = document.querySelector(`.nav-links a[href="#${id}"]`);
+                if (activeLink) activeLink.classList.add('active');
+            }
+        });
+    }, { threshold: 0.3 });
+
+    sections.forEach(section => observer.observe(section));
+
+    const canvas = document.createElement('canvas');
+    canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;opacity:0.07;pointer-events:none;';
+    document.body.appendChild(canvas);
+
+    const ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    ctx.fillStyle = '#00ff99';
+    ctx.font = '12px Courier New';
+
+    const cols = Math.floor(canvas.width / 20);
+    const rows = Math.floor(canvas.height / 16);
+    for (let i = 0; i < cols; i++) {
+        for (let j = 0; j < rows; j++) {
+            ctx.fillText(Math.round(Math.random()), i * 20, j * 16);
+        }
+    }
+</script>
+
+</body>
+</html>
